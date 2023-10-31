@@ -4,6 +4,10 @@ import java.util.List;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
 
+/**
+ * @deprecated Cuando Parlem deje de usar la versión legacy de Paymefy se puede eliminar
+ */
+@Deprecated
 public class InvoiceUpdateRequestDTO {
     private Long customerId;
     private Long invoiceId;

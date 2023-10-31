@@ -1,5 +1,9 @@
 package es.gossan.services.dto.paymefy;
 
+/**
+ * @deprecated Cuando Parlem deje de usar la versión legacy de Paymefy se puede eliminar
+ */
+@Deprecated
 public class AutenticacionRequestDTO {
     private String grant_type;
     private String client_id;
