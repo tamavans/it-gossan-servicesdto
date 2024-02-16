@@ -6,7 +6,7 @@ package es.gossan.core.dto;
 import java.io.Serializable;
 import java.util.UUID;
 
-import javax.xml.bind.annotation.XmlRootElement;
+import jakarta.xml.bind.annotation.XmlRootElement;
 
 /**
  * @author jmsanchezmartagon
