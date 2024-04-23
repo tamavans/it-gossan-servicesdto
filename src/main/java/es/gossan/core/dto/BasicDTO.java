@@ -31,6 +31,10 @@ public class BasicDTO implements Serializable, Comparable<BasicDTO> {
      * descripcion.
      */
     private String description;
+    /**
+     * Permite almacenar información temporal necesaria para el usuario a la hora de realizar ciertas operaciones
+     */
+    private transient Object userData;
 
     /**
      * identifiicador de existencia único, sólo en memoria.
@@ -158,5 +162,13 @@ public class BasicDTO implements Serializable, Comparable<BasicDTO> {
      */
     public void setDtoID(Long dtoID) {
         this.dtoID = dtoID;
+    }
+
+    public Object getUserData() {
+        return userData;
+    }
+
+    public void setUserData(Object userData) {
+        this.userData = userData;
     }
 }
