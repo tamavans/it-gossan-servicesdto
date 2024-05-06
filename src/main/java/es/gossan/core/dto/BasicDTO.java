@@ -6,6 +6,8 @@ package es.gossan.core.dto;
 import java.io.Serializable;
 import java.util.UUID;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
+
 import jakarta.xml.bind.annotation.XmlRootElement;
 
 /**
@@ -125,6 +127,7 @@ public class BasicDTO implements Serializable, Comparable<BasicDTO> {
     /**
      * @return the dtoID
      */
+    @JsonIgnore
     public Long getDtoID() {
         if (dtoID == null) {
             dtoID = Math.abs(UUID.randomUUID().getMostSignificantBits());
